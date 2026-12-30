@@ -1,0 +1,26 @@
+body{
+    /* background-color:rgb(219, 219,219; */
+    background-image: url('../images/image\ 3.jpg');
+    background-repeat:no-repeat;
+    background-size: cover;
+    background-position: center;
+
+}
+h1{
+
+    color:red;
+    text-transform: lowercase;
+    text-align: center;
+    letter-spacing: 5px;
+    font-size: 45px;
+    text-shadow: 3px 3px 4px black;
+}
+.style{
+    font-size:30px;
+    color: green;
+}
+.style2{
+background-color:antiquewhite;
+color:blue;
+        
+    }
