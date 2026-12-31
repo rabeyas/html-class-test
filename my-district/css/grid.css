@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: aliceblue;
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+
+}
+.box{
+    border: 1px solid blue;
+    background-color: white;
+}
+@media (max-width: 576px) {
+    .container{
+        grid-template-columns: 1fr;
+
+    }
+    h1{
+        font-size: 15px;
+    }
+    .box{background-color: aqua;
+    }
+}
+    
+
+@media (min-width: 577px)and (max-width: 768px){
+    .container{
+        grid-template-columns: repeat(2,1fr);
+    }
+    h1{
+        font-size: 20px;
+    }
+    
+}
